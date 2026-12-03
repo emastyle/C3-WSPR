@@ -1,4 +1,6 @@
-SEEED XIAO ESP32-C3 sketch for WSPR. 
+Forked version allows using on esp32-c3-super-mini board.
+
+SEEED XIAO ESP32-C3 sketch for WSPR.
 
 Sketch will compile on Arduino IDE and VSC.
 
