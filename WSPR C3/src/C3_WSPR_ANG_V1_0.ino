@@ -640,6 +640,8 @@ void setup() {
                     status);
   }
 
+  Wire.begin(8, 9);
+
   // initialise the Si5351
   cal_factor = config.cal; 
   si5351.init(SI5351_CRYSTAL_LOAD_10PF, 0, 0);
@@ -698,6 +700,7 @@ void setup() {
     // Try to find stored SSID on local network
     // if not found or empty credentials then start captive AP
     WiFi.mode(WIFI_STA);
+    WiFi.setTxPower(WIFI_POWER_8_5dBm);
     if (!wm.autoConnect("C3-WSPR")) {
       Serial.println("WiFi connect failed, reboot...");
       ESP.restart();

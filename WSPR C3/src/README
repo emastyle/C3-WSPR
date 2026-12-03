@@ -1,3 +1,6 @@
+Forked version allow using on esp32-c3-super-mini board.
+
+
 // WSPR beacon with SEEED XIAO ESP32 C3, SI5351.
 
 // Build-in webserver to configure and NTP connection in 'online' configuration
